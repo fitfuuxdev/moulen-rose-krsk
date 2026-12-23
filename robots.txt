@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fitfuuxdev.github.io/moulen-rose-krsk/sitemap.xml
