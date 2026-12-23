@@ -353,14 +353,16 @@
     requestAnimationFrame(loop);
   });
 
-  /* ---------- hero 3D tilt by mouse ---------- */
+  /* ---------- hero: 3D-наклон фото-кадра + блик + подсветка курсора ---------- */
   var hero = document.querySelector('.hero');
-  var heroScene = hero ? hero.querySelector('.hero__scene') : null;
-  if (hero && heroScene && FINE) {
+  var heroFrame = hero ? hero.querySelector('[data-hero-frame]') : null;
+  if (hero && heroFrame && FINE) {
     var hx = 0, hy = 0, hxT = 0, hyT = 0, hOn = false, hRaf = null;
     var hLoop = function () {
       hx += (hxT - hx) * 0.12; hy += (hyT - hy) * 0.12;
-      heroScene.style.transform = 'perspective(1500px) rotateY(' + (hx * 7).toFixed(2) + 'deg) rotateX(' + (-hy * 5).toFixed(2) + 'deg) scale(1.1) translate3d(' + (-hx * 14).toFixed(1) + 'px,' + (-hy * 10).toFixed(1) + 'px,0)';
+      heroFrame.style.transform = 'perspective(1200px) rotateY(' + (hx * 10).toFixed(2) + 'deg) rotateX(' + (-hy * 8).toFixed(2) + 'deg)';
+      heroFrame.style.setProperty('--hx', (50 + hx * 110).toFixed(1) + '%');
+      heroFrame.style.setProperty('--hy', (35 + hy * 80).toFixed(1) + '%');
       if (hOn || Math.abs(hxT - hx) > 0.001 || Math.abs(hyT - hy) > 0.001) hRaf = requestAnimationFrame(hLoop);
       else { hRaf = null; }
     };
@@ -374,6 +376,13 @@
     }, { passive: true });
     hero.addEventListener('pointerleave', function () { hOn = false; hxT = 0; hyT = 0; if (!hRaf) hRaf = requestAnimationFrame(hLoop); });
   }
+
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    doc.style.setProperty('--mx', e.clientX + 'px');
+    doc.style.setProperty('--my', e.clientY + 'px');
+    doc.classList.add('fx-moved');
+  }, { passive: true });
 
   /* ---------- parallax ---------- */
   var pars = [].slice.call(document.querySelectorAll('[data-par]'));
@@ -447,4 +456,52 @@
       setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 650);
     });
   }
+
+  /* ---------- quiz: подбор букета ---------- */
+  [].slice.call(document.querySelectorAll('[data-quiz]')).forEach(function (root) {
+    var step1 = root.querySelector('[data-qstep="1"]');
+    var step2 = root.querySelector('[data-qstep="2"]');
+    var res = root.querySelector('[data-qres]');
+    var msgEl = root.querySelector('[data-qmsg]');
+    var link = root.querySelector('[data-qlink]');
+    var copyBtn = root.querySelector('[data-qcopy]');
+    var back = root.querySelector('[data-qback]');
+    var wa = root.getAttribute('data-wa') || '';
+    var chat = root.getAttribute('data-chat') || '#';
+    var qlabel = root.getAttribute('data-qlabel') || 'Открыть чат';
+    var occ = '', bud = '';
+    function build() {
+      var m = 'Здравствуйте! Хочу подобрать букет: повод — ' + occ + ', бюджет — ' + bud + '. Подскажите, пожалуйста, варианты.';
+      if (msgEl) msgEl.textContent = m;
+      if (link) link.href = wa ? 'https://wa.me/' + wa + '?text=' + encodeURIComponent(m) : chat;
+    }
+    [].slice.call(root.querySelectorAll('.qopt')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var q = b.getAttribute('data-q'), v = b.getAttribute('data-v') || '';
+        if (q === 'occ') {
+          occ = v;
+          [].slice.call(step1.querySelectorAll('.qopt')).forEach(function (x) { x.classList.remove('is-on'); });
+          b.classList.add('is-on');
+          step1.hidden = true; step2.hidden = false;
+        } else {
+          bud = v;
+          [].slice.call(step2.querySelectorAll('.qopt')).forEach(function (x) { x.classList.remove('is-on'); });
+          b.classList.add('is-on');
+          build();
+          step2.hidden = true; res.hidden = false;
+        }
+      });
+    });
+    if (back) back.addEventListener('click', function () {
+      occ = ''; bud = '';
+      [].slice.call(root.querySelectorAll('.qopt')).forEach(function (x) { x.classList.remove('is-on'); });
+      step2.hidden = true; res.hidden = true; step1.hidden = false;
+    });
+    if (copyBtn) copyBtn.addEventListener('click', function () {
+      var txt = msgEl ? msgEl.textContent : '';
+      function done() { var t = copyBtn.textContent; copyBtn.textContent = 'Скопировано'; setTimeout(function () { copyBtn.textContent = t; }, 1500); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () {});
+    });
+    if (link) { var sp = link.querySelector('span'); if (sp) sp.textContent = qlabel; }
+  });
 })();

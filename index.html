@@ -29,6 +29,7 @@
 
 <div id="pl" class="pl" aria-hidden="true"><span class="pl__mark">M</span><span class="pl__name">Moulen Rose</span><span class="pl__bar"><i></i></span></div>
 <div id="prog" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
   <a class="lg" href="#top" aria-label="Moulen Rose — на главную">
@@ -45,24 +46,39 @@
 
 <main>
 <section class="hero" id="top">
-  <div class="hero__scene" aria-hidden="true"><img src="img/moulen-rose-krsk/hero-lg.webp" alt="" width="1440" height="810" fetchpriority="high"></div>
-  <div class="hero__shade" aria-hidden="true"></div>
-  <div class="hero__frame" aria-hidden="true"></div>
+  <div class="hero__bg" aria-hidden="true">
+    <span class="hero__grid"></span>
+    <span class="hero__glow hero__glow--a" data-par="0.08"></span>
+    <span class="hero__glow hero__glow--b" data-par="0.12"></span>
+  </div>
   <div class="wrap hero__in">
-    <span class="h-kick">Цветочный магазин · Красноярск · ★ 4,9 на 2ГИС</span>
-    <h1>Создаю <em>букеты</em> для тех, кто дарит в Красноярске — вы получаете цветы, которые говорят за вас</h1>
-    <p class="hero__sub">Как помогаю: подбираю состав под повод и бюджет, показываю цену до заказа и собираю в день обращения — вам остаётся написать в мессенджер.</p>
-    <div class="hero__cta">
-      <a class="btn-gold" href="https://t.me/moulen_rose_krsk" target="_blank" rel="noopener"><span>Подобрать букет</span><i>→</i></a>
-      <p class="hero__after">После нажатия откроется Telegram с готовым сообщением — останется нажать «Отправить». Ответим с вариантами и ценами.</p>
+    <div class="hero__copy">
+      <span class="h-kick">Цветочный магазин · Красноярск · ★ 4,9 на 2ГИС</span>
+      <h1>Создаю <em>букеты</em> для тех, кто дарит в Красноярске — вы получаете цветы, которые говорят за вас</h1>
+      <p class="hero__sub">Как помогаю: подбираю состав под повод и бюджет, показываю цену до заказа и собираю в день обращения — вам остаётся написать в мессенджер.</p>
+      <div class="hero__cta">
+        <a class="btn-gold" href="https://t.me/moulen_rose_krsk" target="_blank" rel="noopener"><span>Подобрать букет</span><i>→</i></a>
+        <p class="hero__after">После нажатия откроется Telegram с готовым сообщением — останется нажать «Отправить». Ответим с вариантами и ценами.</p>
+      </div>
+      <a class="hero__alt" href="#catalog">Сначала посмотреть каталог ↓</a>
+      <ul class="hero__stats">
+        <li>★ <b>4,9</b> · 1461 отзыв</li>
+        <li><b>784</b> фото в карточке 2ГИС</li>
+        <li>круглосуточно</li>
+        <li><b>110</b> позиций в прайсе</li>
+      </ul>
     </div>
-    <a class="hero__alt" href="#catalog">Сначала посмотреть каталог ↓</a>
-    <ul class="hero__stats">
-      <li>★ <b>4,9</b> · 1461 отзыв</li>
-      <li><b>784</b> фото в карточке 2ГИС</li>
-      <li>круглосуточно</li>
-      <li><b>110</b> позиций в прайсе</li>
-    </ul>
+    <div class="hero__media">
+      <span class="hero__mono" aria-hidden="true">M</span>
+      <div class="hero__frame" data-hero-frame>
+        <figure class="hero__photo">
+          <img src="img/moulen-rose-krsk/hero-lg.webp" alt="Moulen Rose — цветы в Красноярске" width="1440" height="810" fetchpriority="high">
+          <span class="hero__sheen" aria-hidden="true"></span>
+        </figure>
+      </div>
+      <div class="hero__badge hero__badge--rating" data-par="-0.05"><b>★ 4,9</b><small>1461 отзыв на 2ГИС</small></div>
+      <div class="hero__badge hero__badge--photos" data-par="0.06"><b>784</b><small>фото в карточке</small></div>
+    </div>
   </div>
   <div class="hero__scr" aria-hidden="true">Листайте<i></i></div>
 </section>
@@ -114,11 +130,43 @@
   </div>
 </section>
 
+<section class="sec quizsec" id="quiz">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <div class="sec__tl"><span class="sec__num">03 · Подбор букета</span><h2>Подберите букет <em>за 30 секунд</em></h2></div>
+      <p class="sec__lead">Два вопроса — и сообщение с вашим запросом готово. Останется открыть чат и нажать «Отправить».</p>
+    </div>
+    <div class="quiz" data-quiz data-wa="" data-chat="https://t.me/moulen_rose_krsk" data-qlabel="Написать в Telegram">
+      <div class="quiz__step" data-qstep="1">
+        <p class="quiz__q"><span>01</span>Какой повод?</p>
+        <div class="quiz__opts">
+          <button type="button" class="qopt" data-q="occ" data-v="День рождения">День рождения</button><button type="button" class="qopt" data-q="occ" data-v="Свидание">Свидание</button><button type="button" class="qopt" data-q="occ" data-v="8 Марта">8 Марта</button><button type="button" class="qopt" data-q="occ" data-v="Свадьба">Свадьба</button><button type="button" class="qopt" data-q="occ" data-v="Благодарность">Благодарность</button><button type="button" class="qopt" data-q="occ" data-v="Просто так">Просто так</button>
+        </div>
+      </div>
+      <div class="quiz__step" data-qstep="2" hidden>
+        <p class="quiz__q"><span>02</span>На какой бюджет?</p>
+        <div class="quiz__opts">
+          <button type="button" class="qopt" data-q="bud" data-v="до 2 000 ₽">до 2 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="2 000–5 000 ₽">2 000–5 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="5 000–10 000 ₽">5 000–10 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="от 10 000 ₽">от 10 000 ₽</button>
+        </div>
+        <button type="button" class="quiz__back" data-qback>← Назад</button>
+      </div>
+      <div class="quiz__res" data-qres hidden>
+        <p class="quiz__rt">Запрос готов</p>
+        <p class="quiz__rm" data-qmsg></p>
+        <div class="quiz__ract">
+          <a class="btn-gold" data-qlink href="#" target="_blank" rel="noopener"><span>Написать в Telegram</span><i>→</i></a>
+          <button type="button" class="cbtn" data-qcopy>Скопировать текст</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec price" id="price">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">03 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">04 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
       <p class="sec__lead">110 позиций из прайса салона в 2ГИС. Выберите категорию — покажем состав и стоимость.</p>
     </div>
     <div data-tabs><div class="tabs" role="tablist"><button type="button" class="tb on" data-tab="g0" role="tab">Букеты из 51 розы</button><button type="button" class="tb" data-tab="g1" role="tab">Букеты из 101 розы</button><button type="button" class="tb" data-tab="g2" role="tab">Сборные букеты</button><button type="button" class="tb" data-tab="g3" role="tab">Букеты из 31 розы</button><button type="button" class="tb" data-tab="g4" role="tab">Кустовые розы</button><button type="button" class="tb" data-tab="g5" role="tab">Букеты из 15 роз</button><button type="button" class="tb" data-tab="g6" role="tab">Букеты из 21 розы</button><button type="button" class="tb" data-tab="g7" role="tab">Букеты из 71 розы</button></div><div class="panel on" data-panel="g0"><div class="plists"><ul class="plist"><li><span>51 роза 60 см аваланш</span><b>9380 ₽</b></li><li><span>51 роза 60см наоми</span><b>9380 ₽</b></li><li><span>51 роза 70 см джумилия</span><b>9890 ₽</b></li><li><span>51 роза 70см испания</span><b>9890 ₽</b></li><li><span>51 роза 70 см кимберли</span><b>9890 ₽</b></li><li><span>51 роза 70см мандала</span><b>9890 ₽</b></li><li><span>51 роза 60см мисс пигги</span><b>9380 ₽</b></li><li><span>51 роза 70см талея</span><b>9890 ₽</b></li><li><span>51 роза 70 см шангрила</span><b>9890 ₽</b></li><li><span>51 синяя роза 60см</span><b>18050 ₽</b></li></ul><ul class="plist"><li><span>55 пионовидных роз 70см бабл гам</span><b>17250 ₽</b></li><li><span>51 пионовидная роза 60 см кантри блюз</span><b>18050 ₽</b></li><li><span>51 роза 70см</span><b>9890 ₽</b></li><li><span>51 роза 50 см</span><b>7850 ₽</b></li><li><span>51 роза 50 см</span><b>7850 ₽</b></li><li><span>51 роза 50 см</span><b>7850 ₽</b></li><li><span>51 роза 50 см</span><b>7850 ₽</b></li><li><span>51 роза 70 см</span><b>9890 ₽</b></li><li><span>51 роза 50 см</span><b>7850 ₽</b></li><li><span>51 синяя роза 60 см</span><b>18050 ₽</b></li></ul></div></div><div class="panel" data-panel="g1"><div class="plists"><ul class="plist"><li><span>1001 роза в корзинах</span><b>230180 ₽</b></li><li><span>101 роза 70см аваланш</span><b>19390 ₽</b></li><li><span>101 роза 70 см наоми</span><b>19390 ₽</b></li><li><span>101 роза 70 см джумилия</span><b>19390 ₽</b></li><li><span>101 роза 70см испания</span><b>19390 ₽</b></li><li><span>101 роза 70 см кимберли</span><b>19390 ₽</b></li><li><span>101 роза 70см мандала</span><b>19390 ₽</b></li><li><span>101 роза 60см мисс пигги</span><b>18380 ₽</b></li><li><span>101 роза 70см талея</span><b>19390 ₽</b></li><li><span>101 роза 100см эксплорер</span><b>40600 ₽</b></li></ul><ul class="plist"><li><span>101 синяя роза 60см</span><b>35550 ₽</b></li><li><span>101 роза в корзине</span><b>28180 ₽</b></li><li><span>101 роза в корзине</span><b>28180 ₽</b></li><li><span>101 роза в корзине</span><b>28180 ₽</b></li><li><span>101 роза в корзине</span><b>28180 ₽</b></li><li><span>101 метровая роза</span><b>40600 ₽</b></li><li><span>101 роза 70 см</span><b>19390 ₽</b></li><li><span>101 роза 50 см</span><b>15350 ₽</b></li><li><span>101 роза 50 см</span><b>15350 ₽</b></li></ul></div></div><div class="panel" data-panel="g2"><div class="plists"><ul class="plist"><li><span>151 кустовая роза в корзине</span><b>99560 ₽</b></li><li><span>Букет в корзине</span><b>8000 ₽</b></li><li><span>Букет</span><b>4000 ₽</b></li><li><span>Композиция</span><b>8000 ₽</b></li><li><span>201 роза в корзине</span><b>46180 ₽</b></li><li><span>903 розы в корзинах</span><b>192540 ₽</b></li><li><span>202 розы в корзинах</span><b>56360 ₽</b></li><li><span>301 роза в корзине</span><b>69180 ₽</b></li><li><span>505 роз в корзинах</span><b>120900 ₽</b></li></ul><ul class="plist"><li><span>Композиция</span><b>8000 ₽</b></li><li><span>1001 роза в корзинах</span><b>210180 ₽</b></li><li><span>Сборный букет</span><b>70000 ₽</b></li><li><span>шары в ассортименте</span><b>400 ₽</b></li><li><span>корзина из 701 розы</span><b>146180 ₽</b></li><li><span>корзина из 51 кустовой розы</span><b>40090 ₽</b></li><li><span>5 корзин по 101 розе</span><b>140900 ₽</b></li><li><span>2002 розы в корзинах</span><b>420380 ₽</b></li><li><span>сборная корзина</span><b>80000 ₽</b></li></ul></div></div><div class="panel" data-panel="g3"><div class="plists"><ul class="plist"><li><span>31 роза 70 см аваланш</span><b>6090 ₽</b></li><li><span>31 роза 60 см наоми</span><b>5780 ₽</b></li><li><span>31 роза 70 см джумилия</span><b>6090 ₽</b></li><li><span>31 роза 70 см испания</span><b>6090 ₽</b></li><li><span>31 роза 70 см кимберли</span><b>6090 ₽</b></li><li><span>31 роза 70см мандала</span><b>6090 ₽</b></li></ul><ul class="plist"><li><span>31 роза 60см мисс пигги</span><b>5780 ₽</b></li><li><span>31 роза 70см талея</span><b>6090 ₽</b></li><li><span>31 роза 70см пич аваланш</span><b>6090 ₽</b></li><li><span>41 роза 100 см эксплорер</span><b>16600 ₽</b></li><li><span>35 пионовидных роз 70 см бабл гам</span><b>11050 ₽</b></li><li><span>31 роза 60 см</span><b>5780 ₽</b></li></ul></div></div><div class="panel" data-panel="g4"><div class="plists"><ul class="plist"><li><span>71 кустовая роза 70см берд сонг</span><b>42690 ₽</b></li><li><span>61 кустовая роза в корзине</span><b>44160 ₽</b></li><li><span>101 кустовая роза в корзине</span><b>66560 ₽</b></li><li><span>21 кустовая роза 60см</span><b>11960 ₽</b></li><li><span>35 кустовых роз 70см</span><b>21250 ₽</b></li><li><span>15 кустовых роз 60см</span><b>8600 ₽</b></li></ul><ul class="plist"><li><span>51 кустовая роза 60см</span><b>28760 ₽</b></li><li><span>17 кустовых роз 60см</span><b>9720 ₽</b></li><li><span>51 кустовая роза 70 см</span><b>30290 ₽</b></li><li><span>51 кустовая роза 60 см</span><b>28760 ₽</b></li><li><span>31 кустовая роза 70 см</span><b>18490 ₽</b></li></ul></div></div><div class="panel" data-panel="g5"><div class="plists"><ul class="plist"><li><span>15 белых роз 60 см аваланш</span><b>2900 ₽</b></li><li><span>15 роз 60см наоми</span><b>2900 ₽</b></li><li><span>15 роз 60см джумилия</span><b>2900 ₽</b></li><li><span>15 роз 70см испания</span><b>3050 ₽</b></li><li><span>15 роз 70 см кимберли</span><b>3050 ₽</b></li><li><span>15 роз 70см мандала</span><b>3050 ₽</b></li></ul><ul class="plist"><li><span>15 роз 60см мисс пигги</span><b>2900 ₽</b></li><li><span>15 роз 70 см талея</span><b>3050 ₽</b></li><li><span>17 роз 70 см шангрила</span><b>3430 ₽</b></li><li><span>15 роз 100см эксплорер</span><b>6200 ₽</b></li><li><span>15 пионовидных роз 70 см бабл гам</span><b>4850 ₽</b></li></ul></div></div><div class="panel" data-panel="g6"><div class="plists"><ul class="plist"><li><span>21 роза 60 см наоми</span><b>3980 ₽</b></li><li><span>21 роза 60см аваланш</span><b>3980 ₽</b></li><li><span>21 роза 60см джумилия</span><b>3980 ₽</b></li><li><span>21 роза 70см испания</span><b>4190 ₽</b></li><li><span>21 роза 70см кимберли</span><b>4190 ₽</b></li></ul><ul class="plist"><li><span>21 роза 70см мандала</span><b>4190 ₽</b></li><li><span>21 роза 60см мисс пигги</span><b>3980 ₽</b></li><li><span>21 роза 70см талея</span><b>4190 ₽</b></li><li><span>25 пионовидных роз 70см бабл гам</span><b>7950 ₽</b></li><li><span>21 пионовидная роза 60см кантри блюз</span><b>7550 ₽</b></li></ul></div></div><div class="panel" data-panel="g7"><div class="plists"><ul class="plist"><li><span>71 роза 60см аваланш</span><b>12980 ₽</b></li><li><span>71 роза 70 см наоми</span><b>13690 ₽</b></li><li><span>71 роза 70 см джумилия</span><b>13690 ₽</b></li><li><span>71 роза 70см испания</span><b>13690 ₽</b></li><li><span>71 роза 70см кимберли</span><b>13690 ₽</b></li></ul><ul class="plist"><li><span>71 роза 70см мандала</span><b>13690 ₽</b></li><li><span>71 роза 60см мисс пигги</span><b>12980 ₽</b></li><li><span>71 роза 70см талея</span><b>13690 ₽</b></li><li><span>71 роза 60 см</span><b>12980 ₽</b></li></ul></div></div></div><p class="price-note">Цены из карточки 2ГИС на сегодня. Актуальную стоимость уточняйте в мессенджере или по телефону.</p>
@@ -128,7 +176,7 @@
 <section class="sec" id="photos">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">04 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">05 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
       <p class="sec__lead">784 фото в карточке 2ГИС — здесь лучшие из них. Нажмите на фото, чтобы открыть крупно.</p>
     </div>
     <div class="gal">
@@ -150,7 +198,7 @@
 <section class="sec sec--alt" id="reviews">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">05 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">06 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
       <p class="sec__lead">4,9 на 2ГИС · 1461 оценка в карточке 2ГИС.</p>
     </div>
     <div class="revs">
@@ -167,7 +215,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">06 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">07 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
     </div>
     <div class="steps">
       <div class="step" data-rv><span class="step__n">01</span><h3 class="step__t">Выбираете букет</h3><p class="step__d">Смотрите каталог и прайс на сайте или сразу пишете в мессенджер — подскажем, что подойдёт.</p></div>
@@ -181,7 +229,7 @@
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">07 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">08 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
     </div>
     <div class="faq">
       <details class="acc" data-rv>
@@ -207,7 +255,7 @@
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">08 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
+      <div class="sec__tl"><span class="sec__num">09 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
       <p class="sec__lead">Ответим в мессенджере или по телефону, предложим варианты и назовём цену.</p>
     </div>
     <div class="cont__grid">
